@@ -7,9 +7,13 @@ treat and tag them under the SALT triage method.
 
 ## ▶ Download & Play (Windows — ~2 minutes, no VR headset needed)
 
-1. **[Download GoldenHour-Demo-Win64-2026-09-01.zip](https://1drv.ms/u/c/51f31caac901b95e/IQD0m8e3ubTPSKvNa3CaXjHcAev0CQR1C5r9KET984NRaiA?e=M3Knln)** (3.43 GB, hosted on OneDrive — larger than GitHub's release-asset cap; click **Download** on the page that opens. No Microsoft account needed. SHA-256 on the [release page](https://github.com/cjosewski/golden-hour-demo/releases/tag/demo-2026-09-01))
+1. **[Download GoldenHour-Demo-Win64-2026-09-01.zip](https://1drv.ms/u/c/51f31caac901b95e/IQD0m8e3ubTPSKvNa3CaXjHcAev0CQR1C5r9KET984NRaiA?e=M3Knln)** (3.67 GB, hosted on OneDrive — larger than GitHub's release-asset cap; click **Download** on the page that opens. No Microsoft account needed. SHA-256 on the [release page](https://github.com/cjosewski/golden-hour-demo/releases/tag/demo-2026-09-01))
 2. Right-click the zip → **Extract All** (to Downloads or Desktop — not a very deep folder)
 3. Double-click **`GoldenHour.exe`** — no installer, no settings
+
+> **Downloaded before 2 Sep 2026?** That first upload lacked the on-device speech model, so voice
+> commands did nothing. Re-download — the [release page](https://github.com/cjosewski/golden-hour-demo/releases/tag/demo-2026-09-01)
+> lists the current SHA-256.
 
 > **First launch:** the window may stay dark for ~10–20 seconds while shaders warm up.
 > Windows Firewall may ask to allow **UnrealGame** network access — that is Unreal's developer
@@ -61,7 +65,7 @@ Dev Pipeline).*
 
 ## System requirements
 
-Windows 10/11, a DirectX 12 GPU (GTX 1070 / RX 5700 or better recommended), ~3 GB disk space
+Windows 10/11, a DirectX 12 GPU (GTX 1070 / RX 5700 or better recommended), ~4.6 GB disk space
 after extraction. A microphone is optional (see Controls). No VR hardware required; with an
 OpenXR headset (e.g. Quest 3 via Virtual Desktop/Link) the demo runs in VR.
 
