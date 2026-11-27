@@ -60,9 +60,6 @@ SALT scenario.)
 - Pipeline source: **[golden-hour-ger-pipeline](https://github.com/cjosewski/golden-hour-ger-pipeline)**
 - Recorded run → import → in-game proof, one take: **[pipeline run video](https://github.com/cjosewski/golden-hour-ger-pipeline/releases/download/a10-live-run-2026-08-23/golden-hour-a10-pipeline-run.mp4)**
 
-*Built for ELVTR's "Multi-Agent AI for Game Development" course — Assignment #10 (Complete AI
-Dev Pipeline).*
-
 ## System requirements
 
 Windows 10/11, a DirectX 12 GPU (GTX 1070 / RX 5700 or better recommended), ~4.6 GB disk space
